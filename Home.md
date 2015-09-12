@@ -1,2 +1,4 @@
 Welcome to the DAQ wiki!
-[Task Board](https://waffle.io/MSOE-Supermileage/DAQ)
+
+
+Check out the [Task Board](https://waffle.io/MSOE-Supermileage/DAQ).
